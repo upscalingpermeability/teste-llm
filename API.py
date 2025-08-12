@@ -58,3 +58,7 @@ async def executar_comando(credentials: HTTPBasicCredentials = Depends(security)
             status_code=500,
             detail="Comando não encontrado. Certifique-se de que está disponível no PATH."
         )
+
+
+
+#API PARA TESTAR PORTAS
