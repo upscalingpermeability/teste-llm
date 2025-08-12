@@ -15,3 +15,6 @@ if response.status_code == 200:
     print(response.json())
 else:
     print(f"Erro: {response.status_code} - {response.text}")
+    
+    
+#Função para testar API DESENVOLVIDA"
